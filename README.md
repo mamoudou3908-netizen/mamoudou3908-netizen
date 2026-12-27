@@ -42,6 +42,27 @@ Here are some of my current projects:
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/mamoudoud/)
 
+
+
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r,git,github,rstudio,jupyter" />
+</p>
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mamoudou3908-netizen&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamoudou3908-netizen&layout=compact&theme=tokyonight" width="48%" />
+</p>
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mamoudou3908-netizen&theme=tokyonight" />
+</p>
+
 ---
 
 *"Combining Biology and Technology to better understand the living world."*
